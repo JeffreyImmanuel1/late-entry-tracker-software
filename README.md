@@ -1,1 +1,1 @@
-# late-entry-tracker-software
+A barcode-based student late entry tracking system developed using Java Swing, Oracle Database and ZXing, featuring automated student verification, timetable-based late entry detection and attendance management.
